@@ -1,0 +1,6 @@
+{
+  "name": "ครัวแม่อุบล",
+  "description": "ครัวแม่อุบล (Krua Mae Ubon) - เติมเต็มความสุขทุกมื้ออาหาร ร้านอาหารตามสั่ง หมูกระทะ และรับทำข้าวกล่อง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
